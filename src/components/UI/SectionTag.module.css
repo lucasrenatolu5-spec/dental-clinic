@@ -1,0 +1,23 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent-lt);
+  background: rgba(42, 140, 170, 0.12);
+  border: 1px solid rgba(42, 140, 170, 0.25);
+  border-radius: var(--r-full);
+  padding: var(--sp-1) var(--sp-4);
+}
+
+.tag::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  background: var(--color-accent-lt);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
